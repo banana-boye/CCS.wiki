@@ -70,6 +70,7 @@ Here's an example of how these files are formatted:
     "create:lit_blaze_burner"
   ]
 }
+```
 `"replace": boolean`: Whether this datapack adds or alters the base tags, if its true, any blocks that were previously affected by default by the mod will NOT be affected if not stated in the file, if false (or not present), the following values will only add to the tag.
 `"values": array`: A list of block ids that shall be tagged.
 
